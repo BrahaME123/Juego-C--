@@ -1,0 +1,14 @@
+*.exe
+*.ilk
+*.pdb
+*.zip
+*.obj
+*.dll
+*.exp
+*.nativecodeanalysis.xml
+*.lib
+build
+.vs
+c_cpp_properties.json
+settings.json
+.clangd
